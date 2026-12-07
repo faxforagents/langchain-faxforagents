@@ -1,5 +1,10 @@
 # Changelog
 
+## Unreleased
+
+The agent examples read their chat model from `FAXFORAGENTS_CHAT_MODEL` and no longer pick one.
+The `examples` extra no longer installs a model provider's integration. Add the one you use.
+
 ## 0.2.0 (2026-11-14)
 
 The package has the 17 tools of the hosted MCP server at API 1.20.3. It had 15.

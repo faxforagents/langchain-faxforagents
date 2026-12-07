@@ -39,9 +39,7 @@ def build_agent(model: BaseChatModel):
 
 def main() -> None:
     run_id = os.environ["FAXFORAGENTS_EXAMPLE_RUN_ID"]
-    model = init_chat_model(
-        os.environ.get("FAXFORAGENTS_CHAT_MODEL", "anthropic:claude-sonnet-4-6")
-    )
+    model = init_chat_model(os.environ["FAXFORAGENTS_CHAT_MODEL"])
     graph = build_agent(model)
     prompt = (
         "Prepare a document saying 'Sandbox fax example'. Quote it to +15550000001. "
