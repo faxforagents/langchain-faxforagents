@@ -212,15 +212,14 @@ Both expose preparation and quoting only. Neither exposes a send tool.
 Both use sandbox credentials and the free destination `+15550000001`.
 Model calls require a separate provider credential and can incur provider charges.
 
-Set `ANTHROPIC_API_KEY` through secret settings.
+Set `FAXFORAGENTS_CHAT_MODEL` to the model you want, as LangChain's `provider:model` string.
+Replace `langchain-PROVIDER` below with that provider's LangChain integration, and set its API key through secret settings.
 Set `FAXFORAGENTS_EXAMPLE_RUN_ID` to a stable operation identifier before running either example.
 Choose a different identifier for a different request.
-The default model is `anthropic:claude-sonnet-4-6`.
-Override it with `FAXFORAGENTS_CHAT_MODEL` when using another installed provider integration.
 
 ```bash
-uv run --extra examples python examples/langchain_agent.py
-uv run --extra examples python examples/langgraph_agent.py
+uv run --extra examples --with langchain-PROVIDER python examples/langchain_agent.py
+uv run --extra examples --with langchain-PROVIDER python examples/langgraph_agent.py
 ```
 
 ## Local checks
